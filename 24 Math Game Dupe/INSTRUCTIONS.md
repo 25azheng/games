@@ -14,7 +14,7 @@ A command-line math puzzle game written in Python. You're dealt four numbers and
 
 - **Easy** — numbers 1–9 (with a guaranteed low number), lots of possible solutions.
 - **Medium** — numbers 1–9, a moderate number of solutions.
-- **Hard** — numbers 1–13, only 1–2 solutions — a real challenge.
+- **Hard** — numbers 1–13, only 1–3 solutions — a real challenge.
 
 ## Requirements
 
