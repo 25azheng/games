@@ -1,2 +1,3 @@
-# games
-read the repo name
+# Got any games on your Github?
+
+duh
